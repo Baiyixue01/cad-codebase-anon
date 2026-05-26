@@ -1,0 +1,29 @@
+model_name_or_path: /path/to/data/inference_model/Qwen2.5-Coder-3B-Instruct
+trust_remote_code: true
+
+stage: sft
+do_train: true
+finetuning_type: lora
+template: qwen
+dataset_dir: stage2_code_decoder/outputs/llamafactory_data
+dataset: stage2_qwen25_coder_q1_no_embed
+output_dir: stage2_code_decoder/outputs/stage2_qwen25_coder_q1_no_embed/checkpoints
+overwrite_cache: true
+overwrite_output_dir: true
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16
+learning_rate: 1.0e-4
+num_train_epochs: 3
+bf16: true
+cutoff_len: 32000
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+weight_decay: 1.0e-4
+logging_steps: 10
+save_strategy: epoch
+
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj

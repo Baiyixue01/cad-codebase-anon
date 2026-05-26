@@ -1,0 +1,29 @@
+name: jepa-cad2
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pillow
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - pyyaml
+  - pandas
+  - scipy
+  - pip:
+      - transformers>=4.45
+      - peft>=0.12
+      - accelerate>=0.33
+      - datasets>=2.20
+      - tokenizers>=0.19
+      - sentencepiece>=0.2
+      - protobuf>=4.25
+      - safetensors>=0.4
+      - tqdm>=4.66
+      - einops>=0.8
+      - llamafactory>=0.9

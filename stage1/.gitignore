@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+jepa_stage1_clip_ablation/outputs/cache/
+jepa_stage1_clip_ablation/outputs/*/checkpoints/
+jepa_stage1_clip_ablation/outputs/*/logs/
+jepa_stage1_clip_ablation/outputs/*/eval/
+jepa_stage1_clip_ablation/outputs/compare_experiments.csv
+remote_results/
+results/

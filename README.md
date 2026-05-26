@@ -4,7 +4,7 @@ This repository consolidates the available code components used in a CAD generat
 
 ## Repository Structure
 
-- `stage1/`: placeholder for stage-1 related assets
+- `stage1/`: stage-1 JEPA-style vision-text training and retrieval evaluation code
 - `stage2/`: stage-2 training, decoding, and CAD editor utility code
 - `history_selector/`: history selection models, manifests, and evaluation scripts
 
